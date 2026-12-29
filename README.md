@@ -1,4 +1,3 @@
-Accurate Translation of Duroos
 Translating Scholarly lectures and duroos into the english language accurately 
 
 
