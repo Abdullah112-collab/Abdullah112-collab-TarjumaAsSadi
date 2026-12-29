@@ -3,7 +3,7 @@ Translating Scholarly lectures and duroos into the english language accurately
 
 
 ## Getting Started
-Download a video lecture / dars of your choice and then replace "video_path" with your downloaded video. 
+Download a video lecture / dars of your choice and then replace "video_path" in ENGINE.py with your downloaded video. 
 Generate your own API KEY from Groq - use whisper-large-v3 model
 
 
