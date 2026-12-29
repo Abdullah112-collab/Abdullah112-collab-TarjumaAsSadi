@@ -49,6 +49,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ## Contact
 
 Muhammad Abdullah Afsar –  afsarabdullah4203@yahoo.com
+
 Mohammed Abu al Kalam - 
 
 Project Link: https://github.com/Abdullah112-collab/Abdullah112-collab-TarjumaAsSadi
